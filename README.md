@@ -15,3 +15,8 @@ Rust TUIs, Hyprland desktop tooling, extensions for coding agents. Batumi, Georg
 - **[oh-my-pi](https://github.com/can1357/oh-my-pi)**: TUI and extension bug reports
 - **[vt100-rust](https://github.com/doy/vt100-rust)** · **[shellglass](https://github.com/iksteen/shellglass)**: parser performance and panic reports
 - **[Optimum](https://github.com/StratumServer/Optimum)**: crash and Linux install reports
+
+### License
+
+[MITNC-1.0](LICENSE) covers this profile, its banner and the generator.
+Linked projects have their own licenses.
